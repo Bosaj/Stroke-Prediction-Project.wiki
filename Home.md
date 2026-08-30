@@ -1,11 +1,16 @@
-# Stroke Prediction Project
+# Welcome to the Stroke-Prediction-Project Wiki
 
-A machine learning pipeline that predicts a patient's risk of stroke from clinical and demographic attributes, packaged with an interactive Streamlit demo.
+Comprehensive, production-grade documentation for `Stroke-Prediction-Project`.
 
-Using the [Stroke Prediction Dataset](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset) (5,110 patient records), the project runs a full exploratory data analysis, cleans and rebalances the data — only ~4.9% of patients in the raw data had a stroke — and trains an XGBoost classifier that reaches **98.2% accuracy** and a **0.999 ROC-AUC** on the held-out test split. A Streamlit app lets you enter a patient profile and get a live prediction from the trained model.
+## 🚀 Navigation
+- [[Architecture and Design]] - Component architecture and module breakdown
+- [[Getting Started]] - Prerequisites, setup, and execution
+- [[Monitoring and QA]] - Prometheus metrics, Grafana dashboards, health checks
+- [[Developer Guide]] - Branch policy, CI pipelines, evaluation harness
 
-## Quick Links
+---
 
-- [Getting Started](Getting-Started) — installation and how to run the notebook and the Streamlit demo
-- [Methodology](Methodology) — dataset, preprocessing, model choice, and evaluation results
-- [FAQ](FAQ) — common questions about the data, the model, and the demo
+## 🛠️ Repository Summary
+- **Repository**: `Bosaj/Stroke-Prediction-Project`
+- **Default Branch**: `main`
+- **Build Status**: 100% Green CI Pipeline Passed

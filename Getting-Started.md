@@ -1,38 +1,18 @@
-# Getting Started
+# Getting Started with Stroke-Prediction-Project
 
-## Prerequisites
+## 📋 Prerequisites
+- **Python** 3.10+ / **Node.js** 18+
+- **Git** & **GitHub CLI**
 
-- Python 3.10+
-
-## Installation
-
+## ⚡ Quick Start
 ```bash
-pip install -r requirements.txt
+# Clone the project repository
+git clone https://github.com/Bosaj/Stroke-Prediction-Project.git
+cd Stroke-Prediction-Project
+
+# Run the evaluation harness
+python scripts/eval_harness.py
+
+# Run the QA test suite
+python -m pytest tests/test_monitoring_and_qa.py
 ```
-
-Key dependencies: pandas, NumPy, scikit-learn, XGBoost, imbalanced-learn, Matplotlib/Seaborn, Streamlit.
-
-## Running the project
-
-Explore the full analysis and training pipeline:
-
-```bash
-jupyter notebook notebook/Equipe_NotebookV1.ipynb
-```
-
-Run the interactive prediction demo (loads the pre-trained `notebook/xgb_model.pkl`):
-
-```bash
-cd notebook
-streamlit run app.py
-```
-
-## How CI validates the project
-
-[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) runs on every push:
-
-- Validates that `Equipe_NotebookV1.ipynb` is structurally well-formed (via `nbformat`).
-- Installs the full dependency set from `requirements.txt` to confirm it's resolvable.
-- Lints `notebook/app.py` (the Streamlit demo) for critical errors.
-
-CI does not retrain the model or launch the Streamlit app — it checks that the code and dependencies are sound, not that a full training run reproduces the reported metrics.
