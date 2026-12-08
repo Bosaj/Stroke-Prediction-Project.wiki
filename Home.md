@@ -1,5 +1,7 @@
 # Welcome to the Stroke-Prediction-Project Wiki
 
+**Live showcase:** <https://bosaj.github.io/Stroke-Prediction-Project/> (README and notebooks rendered on GitHub Pages)
+
 Comprehensive, production-grade documentation for `Stroke-Prediction-Project`.
 
 ## 🎓 Academic Module Attribution
